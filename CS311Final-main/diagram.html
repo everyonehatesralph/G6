@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>NFA State Diagram</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+  <script>mermaid.initialize({startOnLoad:true});</script>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; background: #1e1e1e; color: #f0f0f0; padding: 20px; }
+    .mermaid { background: #1e1e1e; }
+    h2 { color: #4CAF50; margin-bottom: 10px; }
+    .result { font-size: 18px; font-weight: bold; margin-top: 15px; padding: 10px; border-radius: 5px; }
+    .accepted { background-color: #2d5a2d; color: #4CAF50; }
+    .rejected { background-color: #5a2d2d; color: #f44336; }
+  </style>
+</head>
+<body>
+  <h2>NFA State Diagram</h2>
+  <div class="result accepted">
+    Result: ACCEPTED ✓
+  </div>
+  <div class="mermaid">
+    graph LR
+    s_0((S0))
+    style s_0 fill:#2196F3,stroke:#1565C0,stroke-width:3px,color:#fff
+    s_0 -->|"A"| s_1
+    s_1((S1))
+    s_1 -->|"epsilon"| s_2
+    s_2((S2))
+    s_2 -->|"G"| s_3
+    s_3((S3))
+    s_3 -->|"epsilon"| s_4
+    s_4((S4))
+    s_4 -->|"T"| s_5
+    s_5((S5))
+    s_5 -->|"epsilon"| s_6
+    s_6((S6))
+    s_6 -->|"C"| s_7
+    s_7((S7))
+    style s_7 fill:#4CAF50,stroke:#2d5a2d,stroke-width:4px,color:#fff
+  </div>
+</body>
+</html>
